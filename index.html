@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的个性化树洞</title>
+    <!-- 相对路径引入样式和脚本 -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>🌳 班级树洞 🌳</h1>
+        
+        <!-- 留言输入区域 -->
+        <div class="input-box">
+            <textarea id="content" placeholder="想说的话（必填）"></textarea>
+            <button onclick="submitMessage()">提交留言</button>
+        </div>
+
+        <!-- 留言展示区域 -->
+        <div class="message-list" id="messageList"></div>
+    </div>
+
+    <!-- 引入脚本文件（命名为script.js） -->
+    <script src="script.js"></script>
+</body>
+</html>
